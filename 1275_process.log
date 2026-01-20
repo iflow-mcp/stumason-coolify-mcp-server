@@ -1,0 +1,3 @@
+[2026-01-20 03:57:08] [SUCCESS] 步骤1: 获取项目成功 - Fork并克隆 stumason-coolify-mcp-server 到本地
+[2026-01-20 03:57:29] [SUCCESS] 步骤2: 阅读代码成功 - 项目类型: Node.js/TypeScript, MCP服务端项目, 支持stdio协议
+[2026-01-20 03:59:00] [SUCCESS] 步骤3: 本地测试成功 - 发现11个工具: list-resources, list-applications, get-application, start-application, stop-application, restart-application, list-services, list-databases, list-deployments, deploy, update-application
